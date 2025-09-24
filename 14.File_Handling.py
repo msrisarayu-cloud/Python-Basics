@@ -1,0 +1,18 @@
+file = open("student.txt","r")
+content = file.read()
+print(content)
+file.close()
+file = open("student.txt","r")
+content = file.readline()
+content1 = file.readline()
+content2 = file.readline()
+print(content)
+print(content1)
+print(content2)
+file = open("student.txt","w")
+file.write("Hello c++\n")
+file.write("Hello python\n")
+lines = ["Hello sarayu\n","Hello Aaradhya\n","Hi Varunteja\n"]
+file.writelines(lines)
+file.close()
+
